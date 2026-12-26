@@ -1,0 +1,119 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333333;
+}
+
+/* Navigation Bar */
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #333333;
+  padding: 15px;
+  text-align: center;
+  z-index: 1000;
+}
+
+#navbar a {
+  color: white;
+  margin: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#navbar a:hover {
+  color: #00bcd4;
+}
+
+/* Welcome Section */
+#welcome-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #eeeeee;
+  padding: 80px 20px 20px;
+}
+
+#welcome-section h1 {
+  font-size: 2.5rem;
+}
+
+#welcome-section p {
+  font-size: 1.1rem;
+}
+
+/* Projects Section */
+#projects {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+#projects h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.project-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.project-tile {
+  background-color: #eeeeee;
+  padding: 25px;
+  margin: 10px;
+  width: 250px;
+  border-radius: 8px;
+}
+
+.project-tile a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.project-tile a:hover {
+  text-decoration: underline;
+}
+
+/* GitHub Profile Link */
+#profile-link {
+  display: block;
+  text-align: center;
+  margin: 30px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+  #navbar a {
+    display: inline-block;
+    margin: 8px;
+  }
+
+  #welcome-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .project-tile {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
